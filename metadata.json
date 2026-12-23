@@ -1,0 +1,6 @@
+{
+  "name": "ClarityReel",
+  "description": "Free AI text-to-video studio that transforms any text into high-definition, easy-to-understand narrated videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
